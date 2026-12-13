@@ -1,0 +1,9 @@
+node_modules/
+.envnode_modules/
+.env
+.env.*
+!.env.example
+node_modules/
+.env
+.env.*
+!.env.example
